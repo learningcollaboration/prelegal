@@ -1,0 +1,69 @@
+{
+  "templates": [
+    {
+      "name": "Mutual Non-Disclosure Agreement",
+      "description": "Standard mutual NDA allowing parties to share confidential information for a specific purpose while protecting proprietary data",
+      "filename": "Mutual-NDA.md"
+    },
+    {
+      "name": "Mutual NDA Cover Page",
+      "description": "Cover page template for the Mutual NDA with customizable fields for parties, effective date, term, and governing law",
+      "filename": "Mutual-NDA-coverpage.md"
+    },
+    {
+      "name": "Cloud Service Agreement",
+      "description": "Comprehensive agreement for cloud-based software services covering service access, support, data processing, payment terms, and liability",
+      "filename": "CSA.md"
+    },
+    {
+      "name": "Design Partner Agreement",
+      "description": "Agreement for early product access and feedback programs where partners help shape product development in exchange for early access",
+      "filename": "Design-Partner-Agreement.md"
+    },
+    {
+      "name": "Service Level Agreement",
+      "description": "SLA defining uptime commitments, response time targets, service credits, and remedies for service performance issues",
+      "filename": "SLA.md"
+    },
+    {
+      "name": "Professional Services Agreement",
+      "description": "Agreement for professional consulting and services delivery covering SOWs, deliverables, acceptance criteria, and payment terms",
+      "filename": "PSA.md"
+    },
+    {
+      "name": "Data Processing Agreement",
+      "description": "DPA establishing data protection obligations for processing personal data, including GDPR compliance and data security measures",
+      "filename": "DPA.md"
+    },
+    {
+      "name": "Software License Agreement",
+      "description": "Standard software licensing agreement covering software access rights, restrictions, support, warranties, and intellectual property",
+      "filename": "Software-License-Agreement.md"
+    },
+    {
+      "name": "Partnership Agreement",
+      "description": "Agreement for business partnerships defining collaboration terms, responsibilities, revenue sharing, and partnership governance",
+      "filename": "Partnership-Agreement.md"
+    },
+    {
+      "name": "Pilot Agreement",
+      "description": "Agreement for pilot programs and trial implementations with limited scope, duration, and evaluation criteria",
+      "filename": "Pilot-Agreement.md"
+    },
+    {
+      "name": "Business Associate Agreement",
+      "description": "HIPAA-compliant BAA for healthcare data handling defining protected health information safeguards and breach notification procedures",
+      "filename": "BAA.md"
+    },
+    {
+      "name": "AI Addendum",
+      "description": "Addendum addressing AI-specific terms including model training, data usage, AI output ownership, and AI-related liability provisions",
+      "filename": "AI-Addendum.md"
+    }
+  ],
+  "source": "CommonPaper",
+  "source_url": "https://github.com/CommonPaper",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "last_updated": "2026-07-14"
+}
